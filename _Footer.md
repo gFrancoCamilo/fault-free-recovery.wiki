@@ -1,0 +1,1 @@
+[AWS Benchmarks](https://github.com/gFrancoCamilo/fault-free-recovery/wiki/AWS-Benchmarks)
